@@ -1,0 +1,27 @@
+# Serviço systemd do servidor de rolagens (servidor.py) no VPS.
+#
+# Instalação (como root):
+#   cp omnea.service /etc/systemd/system/omnea.service
+#   systemctl daemon-reload
+#   systemctl enable --now omnea
+#   curl -s http://127.0.0.1:5050/health      -> {"ok": true}
+#
+# Atualizar o servidor depois: envie só o servidor.py para
+# /home/enzobr-omnea/omnea/ e rode `systemctl restart omnea`.
+#
+# Ouve só em 127.0.0.1: quem recebe as conexões de fora é o nginx
+# (ver nginx-omnea.conf). A porta 5050 NÃO deve ser aberta no firewall.
+
+[Unit]
+Description=OMNEA servidor de rolagens
+After=network.target
+
+[Service]
+User=enzobr-omnea
+WorkingDirectory=/home/enzobr-omnea/omnea
+ExecStart=/usr/bin/python3 /home/enzobr-omnea/omnea/servidor.py --host 127.0.0.1 --port 5050
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
