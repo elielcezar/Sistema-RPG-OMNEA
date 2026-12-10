@@ -47,7 +47,7 @@ ARQUIVO_LOGO_EYE = os.path.join(PASTA_RECURSOS, "eye_white.png")
 ARQUIVO_SOM_GLITCH = os.path.join(PASTA_RECURSOS, "Glitch - Sound Effect (HD).mp3")
 ARQUIVO_CONFIG = os.path.join(PASTA_DADOS, "config.json")
 ARQUIVO_CONFIG_EMBUTIDO = os.path.join(PASTA_RECURSOS, "dados", "config.json")
-SERVIDOR_PADRAO = "http://212.85.19.190:5050"
+SERVIDOR_PADRAO = "https://omnea.enzobr.com"
 INTERVALO_POLL_ROLAGENS_MS = 1000
 
 TAMANHO_FOTO_DIALOG = (120, 120)
