@@ -1,0 +1,2 @@
+# Arquivos que vão para o VPS (Linux) mantêm quebra de linha LF
+deploy/** text eol=lf
