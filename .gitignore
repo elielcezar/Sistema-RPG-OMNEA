@@ -1,0 +1,19 @@
+dados/usuarios.json
+dados/usuarios.json.tmp
+dados/personagens.json
+dados/personagens.json.tmp
+dados/fotos/
+__pycache__/
+*.pyc
+.env
+
+# build do executável (gerado; não versionar)
+build/
+dist/
+dist_novo/
+*.exe
+
+# dados locais e de sessão (não versionar)
+dados/config.json
+dados/rolagens.json
+dados/rolagens.json.tmp
